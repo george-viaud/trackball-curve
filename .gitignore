@@ -1,0 +1,13 @@
+# Everything is private unless it is named here: recordings of your movements, your curves, your device.
+*
+!.gitignore
+!README.md
+!LICENSE
+!install.sh
+!curve.py
+!glide.py
+!editor.py
+!challenge.py
+!follow.py
+!test_editor.py
+!screenshot.png
